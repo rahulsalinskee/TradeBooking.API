@@ -1,0 +1,6 @@
+@TradeBooking.API_HostAddress = http://localhost:5194
+
+GET {{TradeBooking.API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
